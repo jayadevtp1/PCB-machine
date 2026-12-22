@@ -1,0 +1,26 @@
+Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Supplier and ref
+1,"R3, R4",R_0603_1608Metric,2,5k1,0.24,0.48,https://robu.in/product/rc0603jr-075k1l-yageo-res-thick-film-0603-5-1k-ohm-5-0-1w1-10w-%25c2%25b1100ppm-c-pad-smd-t-r/
+2,"C1, C2, C4, C7, C8",C_0805_2012Metric,5,22u,11.00,55.00,https://robu.in/product/0805x226m160nt-fh-16v-22uf-x5r%C2%B120-0805-multilayer-ceramic-capacitors-mlcc-smd-smt-rohs/
+3,"C5, C13, C14, C15",C_0603_1608Metric,4,100n,8.00,32.00,https://robu.in/product/cc0603jrx7r7bb104-yageo-16v-100nf-x7r-%25c2%25b15-0603-multilayer-ceramic-capacitors-mlcc-smd-smt-rohs/
+4,"C6",C_0603_1608Metric,1,1u,0.72,0.72,https://robu.in/product/1uf-1000nf-50v-capacitor-0603-smd-package-pack-of-20/
+5,"C10, C11, C12, C16",CP_Radial_D6.3mm_P2.50mm,4,100u,4.93,19.72,https://robu.in/product/35zlh100mhfct16-3x11-rubycon-100uf-35v-%25c2%25b120-plugind6-3xl11mm-aluminum-electrolytic-capacitors-leaded-rohs/
+6,"D2, D3",D_SMA,2,SS34,8.00,16.00,https://robu.in/product/ss34-schottky-diode-for-high-speed-switching-pack-of-2/
+7,"D4",D_SMA,1,SMBJ15A,21.00,21.00,https://robu.in/product/smbj15a-13-f-diodes-inc-smbj15a-13-f-tvs-diode-smbj-unidirectional-15-v-24-4-v-do-214aa-smb-2-pins/
+8,"DC1",BarrelJack_Horizontal,1,PJ-002A,19.00,19.00,https://robu.in/product/dc-005-female-dc-power-jack-supply-socket-5-5x2-1mm/
+9,"J1, J5",PinHeader_1x03_P2.54mm_Vertical,2,Conn_01x03,16.00,32.00,https://robu.in/product/ds1021-03-1x3sf11-b-connfly-1x3-pin-2-54mm-pin-header-single-row-press-fit-type/
+10,"J2, J3, J9, J11, J13, J15",PinSocket_1x08_P2.54mm_Vertical,6,Conn_01x08,16.00,96.00,https://robu.in/product/fh2-54-09-08pzd-xunpu-plugin1x8-pin-2-54mm-female-headers-rohs/
+11,"J6, J7",PinSocket_1x03_P2.54mm_Vertical,2,Conn_01x03,10.00,20.00,https://robu.in/product/fh2-54-09-03pzd-xunpu-plugin1x3-pin-2-54mm-female-headers-rohs/
+12,"J8, J12, J16",PinSocket_1x04_P2.54mm_Vertical,3,Conn_01x04,12.00,36.00,https://robu.in/product/fh2-54-09-04pzd-xunpu-plugin1x4-pin-2-54mm-female-headers-rohs/
+13,"J4",USB_C_Receptacle_HRO_TYPE-C-31-M-12,1,USB_C_Receptacle_USB2.0_16P,27.00,27.00,https://robu.in/product/type-c-31-m-12-hroparts-5a-1-16p-female-type-c-smd-usb-connectors-rohs/
+14,"PWRM1",PinSocket_1x03_P2.54mm_Vertical,1,K7805-2000R3,261.10,261.10,https://www.dnatechindia.com/k7805-2000r3-mornsun-24v-to-5v-dc-dc-converter-2w-power-supply-module-buy-in-india.html
+15,"Q2",R_0603_1608Metric,1,UMH3N,10.00,10.00,https://robu.in/product/umh3n-hxy-mosfet-npn-150mw-0-1a-50v-sot-363-digital-transistors-rohs/
+16,"R1, R2, R7, R9, R10, R12",R_0603_1608Metric,6,10k,0.24,1.44,https://robu.in/product/rc0603fr-0710kl-yageo-res-thick-film-0603-10k-ohm-1-0-1w1-10w-%25c2%25b1100ppm-c-pad-smd-t-r/
+17,"R8, R11, R13",R_0603_1608Metric,3,1k,0.23,0.69,https://robu.in/product/rc0603fr-071kl-yageo-res-thick-film-0603-1k-ohm-1-0-1w1-10w-%25c2%25b1100ppm-c-pad-smd-t-r/
+18,"R14, R15",R_0603_1608Metric,2,R,0.00,0.00,Unassigned value in KiCad (verify schematic)
+19,"SW2, SW3",SW_PUSH_6mm,2,TS-1088-AR02016,2.73,5.46,https://robu.in/product/1-month-warranty-470/
+20,"TP2, TP3",TestPoint_Pad_D1.5mm,2,TestPoint,0.00,0.00,Bare PCB Pad (No component required)
+21,"U2",SOT-23-6,1,USBLC6-2SC6,11.00,11.00,https://robu.in/product/usblc6-2sc6-ms-msksemi-4-5a-15v-150w-6v-5v-sot-23-6-esd-and-surge-protection-tvs-esd-rohs/
+22,"U3",SOT-223-3_TabPin2,1,AMS1117-3.3,6.00,6.00,https://robu.in/product/ams1117-3-3-slkor-800ma-70db120hz-fixed-3-3v-positive-electrode-18v-sot-223-voltage-regulators-linear-low-drop-out-ldo-regulators-rohs/
+23,"U4",XCVR_ESP32-S3-MINI-1-N8,1,ESP32-S3-MINI-1-N8,329.00,329.00,https://robu.in/product/espressif-esp32-s3-mini-1-n8-module/
+Total (INR),,,54,,,999.61,
+Total (USD),,,54,,,$10.84,
