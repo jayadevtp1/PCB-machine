@@ -15,12 +15,11 @@ Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Su
 14,"PWRM1",PinSocket_1x03_P2.54mm_Vertical,1,K7805-2000R3,261.10,261.10,https://www.dnatechindia.com/k7805-2000r3-mornsun-24v-to-5v-dc-dc-converter-2w-power-supply-module-buy-in-india.html
 15,"Q2",R_0603_1608Metric,1,UMH3N,10.00,10.00,https://robu.in/product/umh3n-hxy-mosfet-npn-150mw-0-1a-50v-sot-363-digital-transistors-rohs/
 16,"R1, R2, R7, R9, R10, R12",R_0603_1608Metric,6,10k,0.24,1.44,https://robu.in/product/rc0603fr-0710kl-yageo-res-thick-film-0603-10k-ohm-1-0-1w1-10w-%25c2%25b1100ppm-c-pad-smd-t-r/
-17,"R8, R11, R13",R_0603_1608Metric,3,1k,0.23,0.69,https://robu.in/product/rc0603fr-071kl-yageo-res-thick-film-0603-1k-ohm-1-0-1w1-10w-%25c2%25b1100ppm-c-pad-smd-t-r/
-18,"R14, R15",R_0603_1608Metric,2,R,0.00,0.00,Unassigned value in KiCad (verify schematic)
-19,"SW2, SW3",SW_PUSH_6mm,2,TS-1088-AR02016,2.73,5.46,https://robu.in/product/1-month-warranty-470/
-20,"TP2, TP3",TestPoint_Pad_D1.5mm,2,TestPoint,0.00,0.00,Bare PCB Pad (No component required)
-21,"U2",SOT-23-6,1,USBLC6-2SC6,11.00,11.00,https://robu.in/product/usblc6-2sc6-ms-msksemi-4-5a-15v-150w-6v-5v-sot-23-6-esd-and-surge-protection-tvs-esd-rohs/
-22,"U3",SOT-223-3_TabPin2,1,AMS1117-3.3,6.00,6.00,https://robu.in/product/ams1117-3-3-slkor-800ma-70db120hz-fixed-3-3v-positive-electrode-18v-sot-223-voltage-regulators-linear-low-drop-out-ldo-regulators-rohs/
-23,"U4",XCVR_ESP32-S3-MINI-1-N8,1,ESP32-S3-MINI-1-N8,329.00,329.00,https://robu.in/product/espressif-esp32-s3-mini-1-n8-module/
+17,"R8, R11, R13, R14, R15",R_0603_1608Metric,5,1k,0.23,2,https://robu.in/product/rc0603fr-071kl-yageo-res-thick-film-0603-1k-ohm-1-0-1w1-10w-%25c2%25b1100ppm-c-pad-smd-t-r/
+18,"SW2, SW3",SW_PUSH_6mm,2,TS-1088-AR02016,2.73,5.46,https://robu.in/product/1-month-warranty-470/
+19,"TP2, TP3",TestPoint_Pad_D1.5mm,2,TestPoint,0.00,0.00,Bare PCB Pad (No component required)
+20,"U2",SOT-23-6,1,USBLC6-2SC6,11.00,11.00,https://robu.in/product/usblc6-2sc6-ms-msksemi-4-5a-15v-150w-6v-5v-sot-23-6-esd-and-surge-protection-tvs-esd-rohs/
+21,"U3",SOT-223-3_TabPin2,1,AMS1117-3.3,6.00,6.00,https://robu.in/product/ams1117-3-3-slkor-800ma-70db120hz-fixed-3-3v-positive-electrode-18v-sot-223-voltage-regulators-linear-low-drop-out-ldo-regulators-rohs/
+22,"U4",XCVR_ESP32-S3-MINI-1-N8,1,ESP32-S3-MINI-1-N8,329.00,329.00,https://robu.in/product/espressif-esp32-s3-mini-1-n8-module/
 Total (INR),,,54,,,999.61,
 Total (USD),,,54,,,$10.84,
